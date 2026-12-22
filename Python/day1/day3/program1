@@ -1,0 +1,8 @@
+num=153
+order=len(str(num))
+total=sum(int(digit)**order for digit in str(num))
+
+if num==total:
+    print(f"{num} is an Amstrong Number")
+else:
+    print(f"{num} is not an Amstrong number")    

@@ -1,0 +1,9 @@
+import math
+
+num=156
+total=sum(math.factorial(int(digit))for digit in str(num))
+
+if total==num:
+    print(f"{num} is a Strong")
+else:
+    print(f"{num} is not Strong")    
