@@ -1,0 +1,5 @@
+arr=[12,45,89,7,23]
+unique_arr = sorted(set(arr))
+second_largest = unique_arr[-2]
+
+print(second_largest)
